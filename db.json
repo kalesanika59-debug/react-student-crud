@@ -1,0 +1,65 @@
+{
+  "students": [
+    {
+      "id": "1",
+      "name": "Sanika Kale",
+      "age": 22,
+      "mobile": "9876543210",
+      "location": "Kolhapur",
+      "qualification": "B.Tech CSE",
+      "passout": 2026,
+      "college": "TKIET"
+    },
+    {
+      "id": "2",
+      "name": "Radha Patil",
+      "age": 23,
+      "mobile": "9876543211",
+      "location": "Pune",
+      "qualification": "B.E IT",
+      "passout": 2025,
+      "college": "COEP"
+    },
+    {
+      "id": "3",
+      "name": "Neha Pawar",
+      "age": 21,
+      "mobile": "9876543212",
+      "location": "Mumbai",
+      "qualification": "B.Sc CS",
+      "passout": 2024,
+      "college": "Mumbai University"
+    },
+    {
+      "id": "4",
+      "name": "Arya Bhosale",
+      "age": 24,
+      "mobile": "9876543213",
+      "location": "Sangli",
+      "qualification": "MCA",
+      "passout": 2026,
+      "college": "Shivaji University"
+    },
+    {
+      "id": "5",
+      "name": "Sneha Pawar",
+      "age": 22,
+      "mobile": "9876543214",
+      "location": "Satara",
+      "qualification": "B.Tech AIDS",
+      "passout": 2026,
+      "college": "KIT College"
+    },
+    {
+      "id": "6",
+      "name": "Sayali Patil",
+      "age": "23",
+      "mobile": "8596325896",
+      "location": "Pune",
+      "qualification": "B.Tech",
+      "passout": "2026",
+      "college": "TKIET,Kolhapur"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
